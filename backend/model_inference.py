@@ -4,7 +4,7 @@ from PIL import Image
 import io
 
 # Path to your trained model file
-MODEL_PATH = "C:\\Users\\anshu\\medivision_ai\\backend\\models\\brain_tumor_cnn.h5"
+MODEL_PATH = ""
 
 model = tf.keras.models.load_model(MODEL_PATH)
 
